@@ -1,324 +1,256 @@
 <!doctype html>
-<html>
-
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <title>Mr sky</title>
-  <meta name="keywords" content="Mr、sky" />
-  <meta name="description" content="Mr、sky" />
-  <link rel="icon" href="images/skydy.png">
-  <link href="css/style.css" rel="stylesheet">
-  <link rel="stylesheet" type="text/css" href="css/index.css">
-  <link rel="stylesheet" type="text/css" href="css/prism.css">
-  <script src="js/jquery-3.1.0.min.js"></script>
-  <style>
-    #Quietflow {
-      display: none
-    }
-
-    body {
-      background: #ECF0F1
-    }
-
-    #btn {
-      float: right;
-      background: white;
-      outline: none;
-      border: 0 none;
-      color: #c3a8f3;
-      font-size: 16px;
-      cursor: pointer;
-    }
-
-    #btn:hover {
-      color: #5c08f1
-    }
-
-    .text>p>span {
-      color: #c3a8f3;
-      margin-right: 12px;
-      font-size: 18px;
-    }
-
-    .text>.t {
-      margin-top: 6px;
-      font-weight: 900;
-    }
-
-    .text>h2 {
-      margin-bottom: 6px
-    }
-
-    .text>h2>span {
-      font-size: 12px;
-      color: #989898;
-    }
-
-    .q-fans>span {
-      color: #966be2
-    }
-    .taglist ul li span {
-    padding: 2px 5px;
-    display: inline-block;
-    float: left;
-    margin-right: 5px;
-    color: #454545;
-}
-  </style>
-  <!--[if lt IE 9]>
-<script src="js/modernizr.js"></script>
-<![endif]-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="丁阳，武汉前端开发工程师，8 年开发经验。参与 UClass 智慧课堂、教学录播和数据中心等项目，专注多端互动与数据可视化。">
+  <title>丁阳 · 前端开发工程师</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232352ea'/%3E%3Cpath d='m12 14-7 6 7 6m11-17-6 22m11-17 7 6-7 6' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="portfolio.js" defer></script>
 </head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="code" viewBox="0 0 40 32"><path d="M11 8 2.5 16 11 24M23.5 3l-7 26M29 8l8.5 8-8.5 8" stroke-width="4.3"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3.5 15v4a1.5 1.5 0 0 0 1.5 1.5h14a1.5 1.5 0 0 0 1.5-1.5v-4"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="work" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12q10 4 20 0M12 13v2"/></symbol>
+    <symbol id="degree" viewBox="0 0 24 24"><path d="m1.3 9 10.7-5.5L22.7 9 12 14.5 1.3 9ZM5 11v6q7 6 14 0v-6m3-1v6"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.11.79-.25.79-.55V20.5c-3.2.69-3.88-1.36-3.88-1.36-.53-1.32-1.28-1.67-1.28-1.67-1.04-.72.08-.7.08-.7 1.15.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.34.95.11-.74.4-1.24.73-1.53-2.55-.29-5.23-1.27-5.23-5.68 0-1.26.45-2.29 1.19-3.1-.12-.3-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.75 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.24 2.75.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.38-5.25 5.67.42.36.79 1.06.79 2.14v3.14c0 .3.2.66.79.55A11.5 11.5 0 0 0 12 .8Z"/>
+    </symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"/></symbol>
+  </svg>
 
-<body id="mydiv">
-  <header>
-    <p style="display:none">administrator</p>
-    <nav id="nav">
-      <ul>
-        <li><a>个人资料</a></li>
-      </ul>
-      <script src="js/silder.js"></script>
-      <!--获取当前页导航 高亮显示标题-->
-    </nav>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="wordmark" href="#home" aria-label="丁阳，返回首页">
+        <svg aria-hidden="true"><use href="#code"/></svg>Ding Yang
+      </a>
+      <a class="button download" href="resume.pdf" download="丁阳-前端开发工程师.pdf">
+        <svg aria-hidden="true"><use href="#download"/></svg>下载简历
+      </a>
+      <button class="menu-toggle" type="button" hidden aria-label="导航菜单" aria-controls="navigation" aria-expanded="false">
+        <svg aria-hidden="true"><use href="#menu"/></svg>
+      </button>
+      <nav id="navigation" aria-label="主导航">
+        <a href="#home" aria-current="location">首页</a>
+        <a href="#projects">项目经历</a>
+        <a href="#experience">工作经历</a>
+        <a href="#skills">专业技能</a>
+        <a href="#about">关于我</a>
+      </nav>
+    </div>
   </header>
-  <div class="mainContent">
-    <aside>
-      <div class="avatar">
-        <a href="#"><span>sky</span></a>
-      </div>
-      <section class="topspaceinfo">
-        <h1>丁阳</h1>
-        <h2>web前端工程师</h2>
-        <p>一个人对手往往是自己，学无止境，行路有良友，便是捷径，带上我吧，一起看到更大的世界</p>
-      </section>
-      <div class="userinfo">
-        <p class="q-fans"> 学&emsp;&emsp;历：<span>本科</span></p>
-        <p class="q-fans"> 工作经验：<span>4年</span></p>
-        <p class="q-fans"> 微&emsp;&emsp;信：<span>dy517057434</span></p>
-        <p class="q-fans">邮&emsp;&emsp;箱：<span>dytosky@163.com</span></p>
-      </div>
-      <section class="newpic">
-        <h2>工作经历</h2>
-        <ul>
-          <li>
-            <p class="q-fans">2019年3月-2020年6月</p>
-            <p class="q-fans" style="margin-top: 2px;margin-bottom: 20px;color: #966be2">武汉美美咖科技有限公司</p>
-          </li>
-          <li>
-            <p class="q-fans">2018年5月-2019年3月</p>
-            <p class="q-fans" style="margin-top: 2px;margin-bottom: 20px;color: #966be2">武汉心跳互动科技有限公司</p>
-          </li>
-          <li>
-            <p class="q-fans">2016年3月-2018年4月</p>
-            <p class="q-fans" style="margin-top: 2px;margin-bottom: 20px;color: #966be2">武汉掌通宝网络科技有限公司</p>
-          </li>
-          <!-- <li>
-            <p class="q-fans">2015年6月-2015年9月</p>
-            <p class="q-fans" style="margin-top: 2px;margin-bottom: 20px;color: #966be2">京东商城</p>
-          </li> -->
-        </ul>
-      </section>
-      <section class="newpic">
-        <h2>教育经历</h2>
-        <ul>
-          <li>
-            <p class="q-fans">2019年12月-2022年6月</p>
-            <p class="q-fans" style="margin-top: 2px;color: #966be2">武汉理工大学</p>
-            <p class="q-fans" style="margin-top: 2px;color: #966be2">本科</p>
-            <p class="q-fans" style="margin-top: 2px;margin-bottom: 20px;color: #966be2">计算机科学与技术</p>
-          </li>
-          <li>
-            <p class="q-fans">2013年9月-2016年6月</p>
-            <p class="q-fans" style="margin-top: 2px;color: #966be2">长江职业学院</p>
-            <p class="q-fans" style="margin-top: 2px;color: #966be2">大专</p>
-            <p class="q-fans" style="margin-top: 2px;margin-bottom: 20px;color: #966be2">物流管理</p>
-          </li>
-        </ul>
-      </section>
-      <section class="taglist">
-        <h2>个人生活</h2>
-        <ul>
-          <li><a href="https://dytosky.gitee.io/web/photoAlbum/index.html" target=“_blank”>相册</a></li>
-          <li><a href="http://dytosky.gitee.io/web/personalVideo/index.html" target=“_blank”>视频</a></li>
-        </ul>
-      </section>
-      <section class="taglist">
-        <h2>全部标签</h2>
-        <ul>
-          <li><span>vue</span></li>
-          <li><span>H5开发</span></li>
-          <li><span>小程序</span></li>
-          <li><span>angular</span></li>
-          <li><span>吉他</span></li>
-          <li><span>电影</span></li>
-          <li><span>学习</span></li>
-          <li><span>音乐</span></li>
-          <li><span>电视</span></li>
-        </ul>
-      </section>
-    </aside>
-    <div class="blogitem">
-      <article>
-        <h2 class="title" style="width:88%"><a href="#">专业技能</a></h2>
-        <ul class="text">
-          <p><span>1</span>熟练使用html、css、js进行排版布局和数据交互，代码结构清晰，命名规范冗余率低；</p>
-          <p><span>2</span>熟悉web主流开发框架，比如vue、angular、react、JQuery、Bootstrap、swiper、layui、easyui、JQuery Mobile、fullpage、impress等前端框架；</p>
-          <p><span>3</span>项目有用到vue（vant，element，view，mint，cube，uniapp）框架，微信小程序（mpvue），对于mvvm开发模式有一定的了解和认知</p>
-          <p><span>4</span>页面实现对各大主流浏览器、移动设备（ios、android），有良好的兼容性；及处理过微信二次分享，阿里云直播接入、websocket即时通讯、第三方支付等</p>
-          <p><span>5</span>熟练使用git命令同步代码，管理项目。熟悉了解php后台语言和常用sql语句</p>
-        </ul>
-        <div class="textfoot">
-        </div>
-      </article>
-      <article>
-        <h2 class="title" style="width:88%"><a target="_blank" href="http://whzhangtongbao.com/">项目经验</a></h2>
-        <ul class="text">
-          <h2>一、美美咖中台服务系统<span>（武汉美美咖科技有限公司）</span></h2>
-          <p class="t">主要职责：</p>
-          <p><span>a</span>运用vue-element-admin框架构建总后台界面</p>
-          <p><span>b</span>使用gitLab代码管理工具，进行版本控制</p>
-          <p><span>c</span>运用eCharts对于数据进行图形化显示</p>
-          <p class="t">项目简介：</p>
-          <p>其包括会员管理、医美管理、报单管理、订单管理、数据管理、医院管理、项目管理、权限管理、管理员管理等。</p>
-        </ul>
-        <ul class="text">
-          <h2>二、美美咖主小程序和美咖管家小程序<span>（武汉美美咖科技有限公司）</span></h2>
-          <p class="t">主要职责：</p>
-          <p><span>a</span>运用mpvue框架构建美美咖主小程序和运用vant构建美咖管家小程序</p>
-          <p><span>b</span>使用gitLab代码管理工具，进行版本控制</p>
-          <p class="t">项目简介：</p>
-          <p>其包括美美咖主小程序生美模块和美咖管家小程序流水单、补贴单、核销等模块</p>
-        </ul>
-        <ul class="text">
-          <h2>三、H5页面开发<span>（武汉美美咖科技有限公司）</span></h2>
-          <p class="t">主要职责：</p>
-          <p><span>a</span>运用vant，mint，cube构建移动端项目</p>
-          <p><span>b</span>运用layui、swiper进行开发H5页面</p>
-          <p class="t">项目简介：</p>
-          <p>h5活动页面的开发。（618，双11，双12，年终大促，每日签到等h5页面）</p>
-        </ul>
-        <ul class="text">
-          <h2>四、创联凯尔Saas云平台总后台管理系统<span>（武汉心跳互动科技有限公司）</span></h2>
-          <p class="t">主要职责：</p>
-          <p><span>a</span>选用vue框架</p>
-          <p><span>b</span>运用vue-element-admin，构建大体总后台界面框架</p>
-          <p><span>c</span>运用数据双向绑定、模块化设计等特性，实现页面的展示</p>
-          <p class="t">项目简介：</p>
-          <p>其包括企业信息、客户管理、合同管理、采购管理、项目管理、预算管理、报表管理、知识管理、协同OA</p>
-        </ul>
-        <ul class="text">
-          <h2>五、创联凯尔Saas云平台官网开发<span>（武汉心跳互动科技有限公司）</span></h2>
-          <p class="t">主要职责：</p>
-          <p><span>a</span>自己选用构建框架</p>
-          <p><span>b</span>用vue+element构建官网界面</p>
-          <p><span>c</span>运用axios、vuex及localstorage等技术，解决页面数据的存储、展示、增删改</p>
-          <p class="t">项目简介：</p>
-          <p>公司对于摆脱鱼鹰和奇鱼两款app，公司经决定开发属于自己的办公软件，解决oa管理、采购管理、项目管理需求，后续对于Saas系统运营起来</p>
-        </ul>
-        <ul class="text">
-          <h2>六、校方管理系统和总后台管理系统<span>（武汉掌通宝网络科技有限公司）</span></h2>
-          <p class="t">主要职责：</p>
-          <p><span>a</span>利用Bootstrap、easyUI、layUI框架构建页面，利用Js实现页面动态效果与数据交互；</p>
-          <p><span>b</span>参与项目需求的分析及修改，对自己负责模块代码进行相应的优化；</p>
-          <p><span>c</span>负责对后期项目的迭代更新，后期进行该网站的维护和重构工作；</p>
-          <p class="t">项目简介：</p>
-          <p>
-            校方管理系统考勤管理、设备管理、汉字听写管理、校务日志、字帖管理、校内巡查。总后台管理系统精品微课、账目管理、学习币管理、诗词练习管理、汉字听写管理
-          </p>
-        </ul>
-        <ul class="text">
-          <h2>七、公司与教育局及学校共同举办活动<span>（武汉掌通宝网络科技有限公司）</span></h2>
-          <p class="t">主要职责：</p>
-          <p><span>a</span>利用Bootstrap框架，使用html5、css3、jQuery、javascript实现页面动态效果；</p>
-          <p><span>b</span>运用Ajax进行后端数据（json）交互及前端页面渲染；</p>
-          <p><span>c</span>调试各种主流浏览器（IE，chrome,Firefox等）的正常运行；</p>
-          <p class="t">项目简介：</p>
-          <p>
-            在掌通宝网络科技公司，共举行两次活动，中华诗词美、汉字听写大赛，借鉴于中央电视台节目的中国诗词大会和中国汉字听写大会。得力于江岸区教育局支持，举办范围为汉口部分学校，汉口辅仁小学、红领巾CBD小学、红领巾寄宿小学、北湖小学、大兴第一实验小学...
-          </p>
-        </ul>
-        <div class="textfoot">
-        </div>
-      </article>
-      <article>
-        <h2 class="title"><a href="#">兴趣爱好与生活经历</a></h2>
-        <ul class="text">
-          <p>爱好：弹吉他，听歌。</p>
-          <p>彩蛋：<a href="https://dytosky.gitee.io/web/photoAlbum/index.html" target=“_blank”>个人生活 - 相册</a>&emsp;&emsp;
-            <!-- <a href="http://dytosky.gitee.io/web/personalVideo/index.html" target=“_blank”>个人生活 - 视频</a></p> -->
-          <p>尾巴：了解更多，微信私聊</p>
-        </ul>
-        <div class="textfoot">
-        </div>
-      </article>
 
-    </div>
-  </div>
+  <main>
+    <section id="home" class="wrap hero" aria-label="个人简介">
+      <div class="intro">
+        <h1>你好，我是<span>丁阳<svg viewBox="0 0 160 17" aria-hidden="true">
+          <path fill="#ff802e" d="M2 12Q65-6 155 5q6 1 2 4-76-5-151 7-7 1-4-4Z"/>
+          <path fill="#ff802e" d="M38 15Q95 5 154 9q6 1 2 3-46-4-118 3Z"/>
+        </svg></span></h1>
+        <p class="role">前端开发工程师</p>
+        <ul class="facts">
+          <li><svg aria-hidden="true"><use href="#location"/></svg>武汉</li>
+          <li><svg aria-hidden="true"><use href="#work"/></svg>8 年经验</li>
+          <li><svg aria-hidden="true"><use href="#degree"/></svg>武汉理工大学 · 本科</li>
+        </ul>
+        <p class="summary">我用 Vue 和 TypeScript 开发教学应用，<br>让师生在手机、电脑和教室大屏上实时互动。</p>
+        <div class="actions">
+          <a class="button primary" href="#about"><svg aria-hidden="true"><use href="#mail"/></svg>联系我</a>
+          <a class="button" href="https://github.com/skydy" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="external" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+        </div>
+      </div>
+      <img class="hero-art" width="1536" height="1024" src="wuhan.webp" alt="武汉长江大桥和黄鹤楼前，戴耳机的工程师在写代码，身旁靠着一把吉他。" fetchpriority="high">
+    </section>
+
+    <section id="projects" class="band">
+      <div class="wrap">
+        <div class="section-line">
+          <h2>项目经历<small lang="en">Projects</small></h2>
+          <div class="filters" role="group" aria-label="按行业筛选项目" hidden>
+            <button type="button" aria-pressed="true" data-filter="all">全部</button>
+            <button type="button" aria-pressed="false" data-filter="education">智慧教育</button>
+            <button type="button" aria-pressed="false" data-filter="beauty">医美服务</button>
+            <button type="button" aria-pressed="false" data-filter="enterprise">企业办公</button>
+          </div>
+        </div>
+        <div class="projects">
+          <article data-sector="education">
+            <div class="art classroom"></div>
+            <div class="project-body">
+              <h3>UClass 智慧课堂</h3>
+              <p>老师在大屏发起互动，学生用自己的设备参与，反馈实时同步到师生两端。</p>
+              <ul class="tags"><li>TypeScript</li><li>GoEasy</li><li>WebSocket</li></ul>
+              <div class="details">
+                <h4>北京文华在线科技股份有限公司（武汉分公司）</h4>
+                <ul>
+                  <li>搭建各端前端框架，封装不同系统的调用方式。覆盖 Web、Windows、Linux、鸿蒙大屏、微信小程序、iOS 和 Android。</li>
+                  <li>通过 GoEasy 同步网页和多种大屏上的课堂数据，实现教师屏与学生屏之间的双向互动。</li>
+                  <li>接入第三方和自研 AI 工具，展示课堂统计与师生画像。与华为工程师一起集成白板和教学资源云存储。</li>
+                  <li>天津大学、武汉工程大学等高校已使用这套方案，赞比亚、哥斯达黎加等地的学校也已开始部署。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article data-sector="education">
+            <div class="art recording"></div>
+            <div class="project-body">
+              <h3>教学录播系统</h3>
+              <p>学校可以按课表自动录课，教师能用电脑或手机实时巡课、回看录像并查看课堂行为分析。</p>
+              <ul class="tags"><li>TypeScript</li><li>ECharts</li><li>七牛云</li></ul>
+              <div class="details">
+                <h4>北京文华在线科技股份有限公司（武汉分公司）</h4>
+                <ul>
+                  <li>参与 Web 和 H5 端的需求评审，梳理实时巡课、录直播管理和听课评议等场景，封装可复用的界面组件。</li>
+                  <li>根据课堂行为分析指标选用 ECharts 和 Highcharts 展示数据，配合华为测试人员优化系统。</li>
+                  <li>针对体积较大的录播文件，接入七牛云分片上传和断点续传，让上传中断后可以接着传。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article data-sector="education">
+            <div class="art analytics"></div>
+            <div class="project-body">
+              <h3>应用中心与数据中心</h3>
+              <p>为教师、学生和管理员提供各自的应用入口，集中展示师生互动、录直播和考试数据。</p>
+              <ul class="tags"><li>Vue 3</li><li>Element Plus</li><li>Vite</li></ul>
+              <div class="details">
+                <h4>北京文华在线科技股份有限公司（武汉分公司）</h4>
+                <ul>
+                  <li>用 Vue 3、Vite 和 Element Plus 开发应用中心，按角色权限划分入口，优化多入口打包配置。</li>
+                  <li>使用 ECharts 和 Highcharts 开发统计图表，按学校需求定制课表和数据看板。</li>
+                  <li>适配电脑、平板和华为智慧大屏，让课表、图表和统计指标在不同屏幕上都清晰可读。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article data-sector="beauty">
+            <div class="art admin"></div>
+            <div class="project-body">
+              <h3>美美咖中台服务系统</h3>
+              <p>运营人员在同一后台管理会员、医院和医美项目，跟踪报单与订单数据。</p>
+              <ul class="tags"><li>Vue</li><li>Element UI</li><li>ECharts</li></ul>
+              <div class="details">
+                <h4>武汉美美咖科技有限公司</h4>
+                <ul>
+                  <li>基于 vue-element-admin 搭建后台界面，组织会员、报单、订单、医院、项目和管理员权限等业务模块。</li>
+                  <li>用 ECharts 将医美业务统计数据转换为图表，通过 GitLab 管理代码和版本。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article data-sector="beauty">
+            <div class="art mini"></div>
+            <div class="project-body">
+              <h3>美美咖与美咖管家小程序</h3>
+              <p>用户在微信小程序中使用生活美容服务，运营人员在美咖管家里查单、核销。</p>
+              <ul class="tags"><li>微信小程序</li><li>mpvue</li><li>Vant</li></ul>
+              <div class="details">
+                <h4>武汉美美咖科技有限公司</h4>
+                <ul>
+                  <li>基于 mpvue 开发美美咖主小程序的生活美容模块，面向消费者提供服务入口。</li>
+                  <li>使用 Vant 开发美咖管家小程序，完成流水单、补贴单和核销等运营功能。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article data-sector="enterprise">
+            <div class="art office"></div>
+            <div class="project-body">
+              <h3>创联凯尔 SaaS 云平台</h3>
+              <p>企业内部的协同办公平台，把日常办公、采购和项目管理集中到一个后台。</p>
+              <ul class="tags"><li>Vue</li><li>vue-element-admin</li></ul>
+              <div class="details">
+                <h4>武汉心跳互动科技有限公司</h4>
+                <ul>
+                  <li>使用 Vue 和 vue-element-admin 搭建云平台总后台，支持协同办公、采购和项目管理。</li>
+                  <li>按业务模块组织页面和组件，通过双向数据绑定处理日常业务表单与页面展示。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="wrap section">
+      <h2>工作经历<small lang="en">Experience</small></h2>
+      <ol class="timeline">
+        <li>
+          <p class="period">2020.08 — 至今</p>
+          <div>
+            <h3>北京文华在线科技股份有限公司<span>（武汉分公司）</span></h3>
+            <p>开发 UClass 智慧课堂、教学录播系统、应用中心和数据中心。与华为团队合作，把课堂互动、白板和教学分析带到多种设备上。</p>
+          </div>
+        </li>
+        <li>
+          <p class="period">2019.03 — 2020.06</p>
+          <div>
+            <h3>武汉美美咖科技有限公司</h3>
+            <p>搭建医美业务中台，开发面向消费者和运营人员的两款微信小程序，覆盖会员、订单、核销与数据统计。</p>
+          </div>
+        </li>
+        <li>
+          <p class="period">2018.05 — 2019.03</p>
+          <div>
+            <h3>武汉心跳互动科技有限公司</h3>
+            <p>参与创联凯尔 SaaS 云平台研发，搭建企业管理后台，开发协同办公、采购和项目管理模块。</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="skills" class="band">
+      <div class="wrap">
+        <h2>专业技能<small lang="en">Skills</small></h2>
+        <dl class="skills">
+          <div><dt>前端开发</dt><dd>使用 HTML、CSS、JavaScript 和 TypeScript 开发页面与组件，熟悉 Vue、React 和 Angular。</dd></div>
+          <div><dt>跨端应用</dt><dd>开发原生微信小程序、mpvue 和 uni-app 应用，用 Electron 构建桌面端，也做过华为 WeLink 应用开发与上架。</dd></div>
+          <div><dt>界面与可视化</dt><dd>使用 Element UI、Element Plus、Vant 和 Ant Design 搭建界面，用 ECharts、Highcharts 呈现业务数据。</dd></div>
+          <div><dt>实时通信与音视频</dt><dd>通过 WebSocket、GoEasy 同步多端消息，接入阿里云直播、七牛云分片上传与断点续传。</dd></div>
+          <div><dt>前端工程化</dt><dd>使用 Vite、webpack、Rollup 和 Gulp 构建项目，用 ESLint、Prettier 和 TypeScript 统一代码规范。</dd></div>
+          <div><dt>协作与 AI 工具</dt><dd>使用 Git、SVN 管理版本，借助 Cursor、GitHub Copilot 和 Trae 辅助开发，有接入 AI 教学分析工具的经验。</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="about" class="wrap section">
+      <h2>关于我<small lang="en">About</small></h2>
+      <div class="about">
+        <div>
+          <h3>丁阳 · 武汉</h3>
+          <p>武汉理工大学 · 计算机科学与技术 · 本科</p>
+          <p>工作之外，喜欢弹吉他、听歌，也喜欢拍照和录像。</p>
+          <div class="life">
+            <a href="photoAlbum/index.html" target="_blank" rel="noopener">个人相册<svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="personalVideo/index.html" target="_blank" rel="noopener">生活视频<svg aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+        <div class="contact">
+          <h3>联系我</h3>
+          <p>邮箱<a href="mailto:dytosky@163.com">dytosky@163.com</a><button hidden aria-label="复制邮箱"><svg aria-hidden="true"><use href="#copy"/></svg></button></p>
+          <p>微信<span>dy517057434</span><button hidden aria-label="复制微信号"><svg aria-hidden="true"><use href="#copy"/></svg></button></p>
+          <div class="notice" role="status"></div>
+        </div>
+      </div>
+    </section>
+  </main>
   <footer>
-    <div class="footavatar">
-      <img src="images/photoCj.jpg" class="footphoto">
-      <ul class="footinfo">
-        <p class="fname"><a href="/dancesmile">丁阳</a> </p>
-        <p class="finfo">性别：男 年龄：27岁 </p>
-        <p>英文名：sky</p>
-      </ul>
-    </div>
-    <div class="Copyright">
-      <ul>
-        <a href="#">QQ：517057434</a><a href="#" style="border-right:0">邮箱：dytosky@163.com</a>
-      </ul>
-      <p>Web site belongs to the sky</p>
-    </div>
+    <div class="wrap"><span>© Ding Yang</span><a href="#home">回到顶部<svg aria-hidden="true"><use href="#up"/></svg></a></div>
   </footer>
+
+  <dialog id="project" aria-labelledby="project-title">
+    <button class="close" type="button" aria-label="关闭项目详情" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="project-content"></div>
+  </dialog>
 </body>
-
 </html>
-<script type="text/javascript">
-  window.onload = function () {
-    //配置
-    var config = {
-      vx: 4,  //小球x轴速度,正为右，负为左
-      vy: 4,  //小球y轴速度
-      height: 2,  //小球高宽，其实为正方形，所以不宜太大
-      width: 2,
-      count: 200,   //点个数
-      color: "121, 162, 185",   //点颜色
-      stroke: "195,168,243",    //线条颜色
-      dist: 6000,   //点吸附距离
-      e_dist: 20000,  //鼠标吸附加速距离
-      max_conn: 10  //点到点最大连接数
-    }
-    //调用
-    CanvasParticle(config);
-    var mobile_flag = isMobile();
-    if (mobile_flag) {
-      $("canvas").css("display", "none")
-    }
-  }
-  function isMobile() {
-    var userAgentInfo = navigator.userAgent;
-
-    var mobileAgents = ["Android", "iPhone", "SymbianOS", "Windows Phone", "iPad", "iPod"];
-
-    var mobile_flag = false;
-
-    //根据userAgent判断是否是手机
-    for (var v = 0; v < mobileAgents.length; v++) {
-      if (userAgentInfo.indexOf(mobileAgents[v]) > 0) {
-        mobile_flag = true;
-        break;
-      }
-    }
-
-    var screen_width = window.screen.width;
-    var screen_height = window.screen.height;
-
-    //根据屏幕分辨率判断是否是手机
-    if (screen_width < 500 && screen_height < 800) {
-      mobile_flag = true;
-    }
-
-    return mobile_flag;
-  }
-</script>
-<script type="text/javascript" src="js/canvas-particle.js"></script>
